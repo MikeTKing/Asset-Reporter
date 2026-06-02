@@ -209,16 +209,7 @@ tests/test_database.py::test_multiple_snapshots_per_machine PASSED
 
 ---
 
-## Skills Demonstrated
 
-- Python CLI development (`argparse`, packages, modules)
-- SQL schema design, `JOIN`, subqueries, `GROUP BY`, aggregates
-- Cross-platform scripting (Windows PowerShell + Linux Bash)
-- `psutil` for live system metrics
-- SQLite via Python stdlib — no ORM
-- Automated scheduling (cron + Task Scheduler)
-- Unit testing with pytest
-- Clean project structure and documentation
 
 ---
 
