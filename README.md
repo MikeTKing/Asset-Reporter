@@ -215,8 +215,6 @@ tests/test_database.py::test_multiple_snapshots_per_machine PASSED
 
 <div align="center">
 
-**Michael King** · IT Support Intern · A.A.S. Information Technology, Gwinnett Technical College
 
-[github.com/MikeTKing](https://github.com/MikeTKing) · [linkedin.com/in/michael-king-724247366](https://linkedin.com/in/michael-king-724247366)
 
 </div>
