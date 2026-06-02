@@ -102,7 +102,7 @@ crontab -e
 [SUMMARY — Latest snapshot per machine]
   hostname         os       collected_at          cpu_percent  ram_percent  disk_percent  uptime_hours  antivirus
   ---------------  -------  --------------------  -----------  -----------  ------------  ------------  --------------------------------
-  DESKTOP-2SS92RT  Windows  2026-06-02 19:01:20   53.1         85.8         86.9          6.62          Windows Defender (4.18.26050.15)
+  DESKTOP-Example  Windows  2026-06-02 19:01:20   53.1         85.8         86.9          6.62          Windows Defender (4.18.26050.15)
 ```
 
 ---
